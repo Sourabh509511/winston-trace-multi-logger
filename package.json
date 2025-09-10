@@ -1,0 +1,41 @@
+{
+  "name": "winston-multi-args",
+  "version": "1.0.0",
+  "description": "Winston logger with comma-separated multiple arguments support",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node A.ts",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:verbose": "jest --verbose",
+     "test:debug": "node --inspect-brk node_modules/.bin/jest --runInBand",
+    "test:debug:watch": "node --inspect-brk node_modules/.bin/jest --runInBand --watch",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "winston",
+    "logger",
+    "multiple",
+    "arguments",
+    "comma",
+    "separated"
+  ],
+  "author": "Sourabh Pandey",
+  "license": "MIT",
+  "peerDependencies": {
+    "winston": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^16.18.126",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.4.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2",
+    "winston": "^3.8.0"
+  }
+}
